@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:53:18.163Z",
+  "updatedAt": "2026-12-07T11:06:56.343Z",
   "total": 7955,
   "data": [
     {
@@ -223106,12 +223106,12 @@
       "code": "R00000087124",
       "price": "3319",
       "old_price": "3519",
-      "availability": "true",
-      "stock": "5",
+      "availability": "false",
+      "stock": "0",
       "warehouses": [
         {
           "id": "05-CV",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "manufacturer",
@@ -223694,12 +223694,12 @@
       "code": "R00000087145",
       "price": "870",
       "old_price": "923",
-      "availability": "false",
-      "stock": "0",
+      "availability": "true",
+      "stock": "5",
       "warehouses": [
         {
           "id": "05-CV",
-          "stock": 0
+          "stock": 5
         }
       ],
       "warranty_type": "manufacturer",
@@ -223722,12 +223722,12 @@
       "code": "R00000087146",
       "price": "781",
       "old_price": "828",
-      "availability": "false",
-      "stock": "0",
+      "availability": "true",
+      "stock": "5",
       "warehouses": [
         {
           "id": "05-CV",
-          "stock": 0
+          "stock": 5
         }
       ],
       "warranty_type": "manufacturer",
@@ -223834,12 +223834,12 @@
       "code": "R00000087150",
       "price": "2855",
       "old_price": "3027",
-      "availability": "true",
-      "stock": "5",
+      "availability": "false",
+      "stock": "0",
       "warehouses": [
         {
           "id": "05-CV",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "manufacturer",
@@ -224366,12 +224366,12 @@
       "code": "R00000087169",
       "price": "4799",
       "old_price": "5087",
-      "availability": "true",
-      "stock": "5",
+      "availability": "false",
+      "stock": "0",
       "warehouses": [
         {
           "id": "05-CV",
-          "stock": 5
+          "stock": 0
         }
       ],
       "warranty_type": "manufacturer",
