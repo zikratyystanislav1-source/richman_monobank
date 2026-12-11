@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:04:56.299Z",
+  "updatedAt": "2026-12-11T10:53:06.576Z",
   "total": 7955,
   "data": [
     {
@@ -106851,11 +106851,11 @@
       "price": "7950",
       "old_price": "8427",
       "availability": "true",
-      "stock": "153",
+      "stock": "143",
       "warehouses": [
         {
           "id": "03-CH",
-          "stock": 153
+          "stock": 143
         }
       ],
       "warranty_type": "manufacturer",
