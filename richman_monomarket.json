@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T04:53:11.388Z",
+  "updatedAt": "2026-12-30T08:34:19.345Z",
   "total": 8692,
   "data": [
     {
@@ -175,11 +175,11 @@
       "price": "9552",
       "old_price": null,
       "availability": "true",
-      "stock": "126",
+      "stock": "120",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 126
+          "stock": 120
         }
       ],
       "warranty_type": "manufacturer",
@@ -567,11 +567,11 @@
       "price": "6792",
       "old_price": null,
       "availability": "true",
-      "stock": "78",
+      "stock": "77",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 78
+          "stock": 77
         }
       ],
       "warranty_type": "manufacturer",
@@ -1155,11 +1155,11 @@
       "price": "4638",
       "old_price": null,
       "availability": "true",
-      "stock": "14",
+      "stock": "15",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 14
+          "stock": 15
         }
       ],
       "warranty_type": "manufacturer",
@@ -1575,11 +1575,11 @@
       "price": "9048",
       "old_price": null,
       "availability": "true",
-      "stock": "23",
+      "stock": "22",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 23
+          "stock": 22
         }
       ],
       "warranty_type": "manufacturer",
@@ -1883,11 +1883,11 @@
       "price": "17448",
       "old_price": null,
       "availability": "true",
-      "stock": "68",
+      "stock": "67",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 68
+          "stock": 67
         }
       ],
       "warranty_type": "manufacturer",
@@ -1939,11 +1939,11 @@
       "price": "28170",
       "old_price": null,
       "availability": "true",
-      "stock": "18",
+      "stock": "17",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 18
+          "stock": 17
         }
       ],
       "warranty_type": "manufacturer",
@@ -2275,11 +2275,11 @@
       "price": "7746",
       "old_price": null,
       "availability": "true",
-      "stock": "50",
+      "stock": "49",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 50
+          "stock": 49
         }
       ],
       "warranty_type": "manufacturer",
@@ -3619,11 +3619,11 @@
       "price": "1026",
       "old_price": null,
       "availability": "true",
-      "stock": "9",
+      "stock": "8",
       "warehouses": [
         {
           "id": "02-DP",
-          "stock": 9
+          "stock": 8
         }
       ],
       "warranty_type": "manufacturer",
@@ -36915,11 +36915,11 @@
       "price": "9492",
       "old_price": null,
       "availability": "true",
-      "stock": "9",
+      "stock": "8",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 9
+          "stock": 8
         }
       ],
       "warranty_type": "manufacturer",
@@ -42655,11 +42655,11 @@
       "price": "12576",
       "old_price": null,
       "availability": "true",
-      "stock": "7",
+      "stock": "6",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 7
+          "stock": 6
         }
       ],
       "warranty_type": "manufacturer",
@@ -45091,11 +45091,11 @@
       "price": "8664",
       "old_price": null,
       "availability": "true",
-      "stock": "1",
+      "stock": "2",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 1
+          "stock": 2
         }
       ],
       "warranty_type": "manufacturer",
@@ -46435,11 +46435,11 @@
       "price": "4524",
       "old_price": null,
       "availability": "true",
-      "stock": "4",
+      "stock": "3",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 4
+          "stock": 3
         }
       ],
       "warranty_type": "manufacturer",
@@ -66740,18 +66740,18 @@
     },
     {
       "code": "R00000081167",
-      "price": "10320",
+      "price": "0",
       "old_price": null,
-      "availability": "true",
-      "stock": "1",
+      "availability": "false",
+      "stock": "0",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "manufacturer",
-      "warranty_period": 60,
+      "warranty_period": 0,
       "max_pay_in_parts": "12",
       "delivery_methods": [
         {
@@ -66882,16 +66882,16 @@
       "code": "R00000081208",
       "price": "16513",
       "old_price": null,
-      "availability": "false",
-      "stock": "0",
+      "availability": "true",
+      "stock": "1",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 0
+          "stock": 1
         }
       ],
       "warranty_type": "manufacturer",
-      "warranty_period": 0,
+      "warranty_period": 300,
       "max_pay_in_parts": "7",
       "delivery_methods": [
         {
@@ -67190,16 +67190,16 @@
       "code": "R00000081247",
       "price": "9970",
       "old_price": "10569",
-      "availability": "false",
-      "stock": "0",
+      "availability": "true",
+      "stock": "3",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 0
+          "stock": 3
         }
       ],
       "warranty_type": "manufacturer",
-      "warranty_period": 0,
+      "warranty_period": 24,
       "max_pay_in_parts": "9",
       "delivery_methods": [
         {
@@ -67863,11 +67863,11 @@
       "price": "16900",
       "old_price": "17914",
       "availability": "true",
-      "stock": "1",
+      "stock": "3",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 1
+          "stock": 3
         }
       ],
       "warranty_type": "manufacturer",
@@ -68476,8 +68476,8 @@
     },
     {
       "code": "R00000075246",
-      "price": "794",
-      "old_price": null,
+      "price": "528",
+      "old_price": "794",
       "availability": "true",
       "stock": "3",
       "warehouses": [
@@ -69038,16 +69038,16 @@
       "code": "R00000081556",
       "price": "1241",
       "old_price": "1316",
-      "availability": "false",
-      "stock": "0",
+      "availability": "true",
+      "stock": "1",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 0
+          "stock": 1
         }
       ],
       "warranty_type": "manufacturer",
-      "warranty_period": 0,
+      "warranty_period": 24,
       "max_pay_in_parts": "9",
       "delivery_methods": [
         {
@@ -69850,16 +69850,16 @@
       "code": "R00000081706",
       "price": "11654",
       "old_price": null,
-      "availability": "false",
-      "stock": "0",
+      "availability": "true",
+      "stock": "1",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 0
+          "stock": 1
         }
       ],
       "warranty_type": "manufacturer",
-      "warranty_period": 0,
+      "warranty_period": 36,
       "max_pay_in_parts": "7",
       "delivery_methods": [
         {
@@ -70856,18 +70856,18 @@
     },
     {
       "code": "R00000081852",
-      "price": "1728",
+      "price": "0",
       "old_price": null,
-      "availability": "true",
-      "stock": "1",
+      "availability": "false",
+      "stock": "0",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "manufacturer",
-      "warranty_period": 120,
+      "warranty_period": 0,
       "max_pay_in_parts": "12",
       "delivery_methods": [
         {
@@ -71052,18 +71052,18 @@
     },
     {
       "code": "R00000081888",
-      "price": "4059",
+      "price": "0",
       "old_price": null,
-      "availability": "true",
-      "stock": "1",
+      "availability": "false",
+      "stock": "0",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "manufacturer",
-      "warranty_period": 120,
+      "warranty_period": 0,
       "max_pay_in_parts": "12",
       "delivery_methods": [
         {
@@ -75812,8 +75812,8 @@
     },
     {
       "code": "R00000075348",
-      "price": "2569",
-      "old_price": null,
+      "price": "1812",
+      "old_price": "2569",
       "availability": "true",
       "stock": "3",
       "warehouses": [
@@ -76151,11 +76151,11 @@
       "price": "6531",
       "old_price": null,
       "availability": "true",
-      "stock": "1",
+      "stock": "3",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 1
+          "stock": 3
         }
       ],
       "warranty_type": "manufacturer",
@@ -79284,8 +79284,8 @@
     },
     {
       "code": "R00000075244",
-      "price": "732",
-      "old_price": null,
+      "price": "540",
+      "old_price": "732",
       "availability": "true",
       "stock": "3",
       "warehouses": [
@@ -79620,7 +79620,7 @@
     },
     {
       "code": "R00000083202",
-      "price": "10284",
+      "price": "10290",
       "old_price": null,
       "availability": "true",
       "stock": "1",
@@ -80154,16 +80154,16 @@
       "code": "R00000083279",
       "price": "23689",
       "old_price": "25111",
-      "availability": "false",
-      "stock": "0",
+      "availability": "true",
+      "stock": "1",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 0
+          "stock": 1
         }
       ],
       "warranty_type": "manufacturer",
-      "warranty_period": 0,
+      "warranty_period": 60,
       "max_pay_in_parts": "9",
       "delivery_methods": [
         {
@@ -80407,11 +80407,11 @@
       "price": "2366",
       "old_price": "2508",
       "availability": "true",
-      "stock": "3",
+      "stock": "1",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 3
+          "stock": 1
         }
       ],
       "warranty_type": "manufacturer",
@@ -81443,11 +81443,11 @@
       "price": "3003",
       "old_price": "3184",
       "availability": "true",
-      "stock": "1",
+      "stock": "3",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 1
+          "stock": 3
         }
       ],
       "warranty_type": "manufacturer",
@@ -81891,11 +81891,11 @@
       "price": "15032",
       "old_price": "15934",
       "availability": "true",
-      "stock": "3",
+      "stock": "1",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 3
+          "stock": 1
         }
       ],
       "warranty_type": "manufacturer",
@@ -84746,16 +84746,16 @@
       "code": "R00000083952",
       "price": "8631",
       "old_price": "9149",
-      "availability": "false",
-      "stock": "0",
+      "availability": "true",
+      "stock": "1",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 0
+          "stock": 1
         }
       ],
       "warranty_type": "manufacturer",
-      "warranty_period": 0,
+      "warranty_period": 36,
       "max_pay_in_parts": "9",
       "delivery_methods": [
         {
@@ -86816,8 +86816,8 @@
     },
     {
       "code": "R00000075391",
-      "price": "2906",
-      "old_price": null,
+      "price": "2118",
+      "old_price": "2906",
       "availability": "true",
       "stock": "3",
       "warehouses": [
@@ -87715,11 +87715,11 @@
       "price": "13344",
       "old_price": null,
       "availability": "true",
-      "stock": "1",
+      "stock": "3",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 1
+          "stock": 3
         }
       ],
       "warranty_type": "manufacturer",
@@ -88160,8 +88160,8 @@
     },
     {
       "code": "R00000075309",
-      "price": "3434",
-      "old_price": null,
+      "price": "2568",
+      "old_price": "2568",
       "availability": "true",
       "stock": "3",
       "warehouses": [
@@ -88664,14 +88664,14 @@
     },
     {
       "code": "R00000084589",
-      "price": "744",
+      "price": "0",
       "old_price": null,
-      "availability": "true",
-      "stock": "3",
+      "availability": "false",
+      "stock": "0",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 3
+          "stock": 0
         }
       ],
       "warranty_type": "manufacturer",
@@ -91187,11 +91187,11 @@
       "price": "1818",
       "old_price": null,
       "availability": "true",
-      "stock": "1",
+      "stock": "3",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 1
+          "stock": 3
         }
       ],
       "warranty_type": "manufacturer",
@@ -91214,16 +91214,16 @@
       "code": "R00000084930",
       "price": "15778",
       "old_price": "16725",
-      "availability": "false",
-      "stock": "0",
+      "availability": "true",
+      "stock": "1",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 0
+          "stock": 1
         }
       ],
       "warranty_type": "manufacturer",
-      "warranty_period": 0,
+      "warranty_period": 120,
       "max_pay_in_parts": "7",
       "delivery_methods": [
         {
@@ -91548,8 +91548,8 @@
     },
     {
       "code": "R00000075258",
-      "price": "3641",
-      "old_price": null,
+      "price": "2568",
+      "old_price": "3641",
       "availability": "true",
       "stock": "3",
       "warehouses": [
@@ -91914,16 +91914,16 @@
       "code": "R00000085035",
       "price": "12601",
       "old_price": "13358",
-      "availability": "true",
-      "stock": "1",
+      "availability": "false",
+      "stock": "0",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 1
+          "stock": 0
         }
       ],
       "warranty_type": "manufacturer",
-      "warranty_period": 96,
+      "warranty_period": 0,
       "max_pay_in_parts": "7",
       "delivery_methods": [
         {
@@ -94715,11 +94715,11 @@
       "price": "9648",
       "old_price": "10227",
       "availability": "true",
-      "stock": "3",
+      "stock": "1",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 3
+          "stock": 1
         }
       ],
       "warranty_type": "manufacturer",
@@ -94880,7 +94880,7 @@
     },
     {
       "code": "R00000074719",
-      "price": "50766",
+      "price": "50814",
       "old_price": null,
       "availability": "true",
       "stock": "1",
@@ -94939,11 +94939,11 @@
       "price": "8924",
       "old_price": "9460",
       "availability": "true",
-      "stock": "1",
+      "stock": "3",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 1
+          "stock": 3
         }
       ],
       "warranty_type": "manufacturer",
@@ -95247,11 +95247,11 @@
       "price": "21205",
       "old_price": "22478",
       "availability": "true",
-      "stock": "1",
+      "stock": "3",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 1
+          "stock": 3
         }
       ],
       "warranty_type": "manufacturer",
@@ -97627,11 +97627,11 @@
       "price": "9027",
       "old_price": "9569",
       "availability": "true",
-      "stock": "3",
+      "stock": "1",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 3
+          "stock": 1
         }
       ],
       "warranty_type": "manufacturer",
@@ -98998,16 +98998,16 @@
       "code": "R00000075294",
       "price": "4684",
       "old_price": "4966",
-      "availability": "false",
-      "stock": "0",
+      "availability": "true",
+      "stock": "1",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 0
+          "stock": 1
         }
       ],
       "warranty_type": "manufacturer",
-      "warranty_period": 0,
+      "warranty_period": 60,
       "max_pay_in_parts": "9",
       "delivery_methods": [
         {
@@ -99083,11 +99083,11 @@
       "price": "8542",
       "old_price": "9055",
       "availability": "true",
-      "stock": "1",
+      "stock": "3",
       "warehouses": [
         {
           "id": "04-KV",
-          "stock": 1
+          "stock": 3
         }
       ],
       "warranty_type": "manufacturer",
@@ -99556,8 +99556,8 @@
     },
     {
       "code": "R00000075256",
-      "price": "3641",
-      "old_price": null,
+      "price": "2628",
+      "old_price": "3641",
       "availability": "true",
       "stock": "3",
       "warehouses": [
@@ -100816,8 +100816,8 @@
     },
     {
       "code": "R00000075399",
-      "price": "12332",
-      "old_price": null,
+      "price": "9222",
+      "old_price": "9222",
       "availability": "true",
       "stock": "3",
       "warehouses": [
@@ -134447,11 +134447,11 @@
       "price": "6637",
       "old_price": "7036",
       "availability": "true",
-      "stock": "5",
+      "stock": "4",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 5
+          "stock": 4
         }
       ],
       "warranty_type": "manufacturer",
@@ -136883,11 +136883,11 @@
       "price": "5548",
       "old_price": "5881",
       "availability": "true",
-      "stock": "8",
+      "stock": "5",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 8
+          "stock": 5
         }
       ],
       "warranty_type": "manufacturer",
@@ -168663,11 +168663,11 @@
       "price": "1884",
       "old_price": "1998",
       "availability": "true",
-      "stock": "53",
+      "stock": "51",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 53
+          "stock": 51
         }
       ],
       "warranty_type": "manufacturer",
@@ -174935,11 +174935,11 @@
       "price": "5278",
       "old_price": "5595",
       "availability": "true",
-      "stock": "65",
+      "stock": "64",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 65
+          "stock": 64
         }
       ],
       "warranty_type": "manufacturer",
@@ -176419,11 +176419,11 @@
       "price": "1160",
       "old_price": "1230",
       "availability": "true",
-      "stock": "16",
+      "stock": "17",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 16
+          "stock": 17
         }
       ],
       "warranty_type": "manufacturer",
@@ -188711,11 +188711,11 @@
       "price": "1986",
       "old_price": "2106",
       "availability": "true",
-      "stock": "23",
+      "stock": "22",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 23
+          "stock": 22
         }
       ],
       "warranty_type": "manufacturer",
@@ -192967,11 +192967,11 @@
       "price": "31746",
       "old_price": null,
       "availability": "true",
-      "stock": "27",
+      "stock": "26",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 27
+          "stock": 26
         }
       ],
       "warranty_type": "manufacturer",
@@ -193107,11 +193107,11 @@
       "price": "6996",
       "old_price": null,
       "availability": "true",
-      "stock": "4",
+      "stock": "3",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 4
+          "stock": 3
         }
       ],
       "warranty_type": "manufacturer",
@@ -208339,11 +208339,11 @@
       "price": "2100",
       "old_price": null,
       "availability": "true",
-      "stock": "12",
+      "stock": "11",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 12
+          "stock": 11
         }
       ],
       "warranty_type": "manufacturer",
@@ -208927,11 +208927,11 @@
       "price": "270",
       "old_price": null,
       "availability": "true",
-      "stock": "282",
+      "stock": "277",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 282
+          "stock": 277
         }
       ],
       "warranty_type": "manufacturer",
@@ -210439,11 +210439,11 @@
       "price": "12041",
       "old_price": "12764",
       "availability": "true",
-      "stock": "2",
+      "stock": "5",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 2
+          "stock": 5
         }
       ],
       "warranty_type": "manufacturer",
@@ -214219,11 +214219,11 @@
       "price": "6162",
       "old_price": null,
       "availability": "true",
-      "stock": "313",
+      "stock": "312",
       "warehouses": [
         {
           "id": "01-GP",
-          "stock": 313
+          "stock": 312
         }
       ],
       "warranty_type": "manufacturer",
